@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="hi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Services – Shoolini Digital Sewa</title><meta name="description" content="Shoolini Digital Sewa – Services list: PAN, Passport, Driving License, ITR, PF, Ayushman, PVC and many more services available at Rabaun, Solan CSC center."><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="images/logo-placeholder.png" alt=""><span>Shoolini Digital Sewa</span></a></div></header>
+<main class="container">
+  <h1>हमारी सेवाएँ (Services)</h1>
+  <p>नीचे दी गई सेवाएँ Shoolini Digital Sewa (CSC) पर उपलब्ध हैं।</p>
+  <section class="top-services">
+    <h2>Top Services</h2>
+    <ul>
+      <li><a href="service-pan.html">पैन कार्ड (PAN Card)</a></li>
+      <li><a href="service-driving-license.html">ड्राइविंग लाइसेंस (Driving License)</a></li>
+      <li><a href="service-passport.html">पासपोर्ट (Passport)</a></li>
+      <li><a href="service-domicile.html">निवास प्रमाणपत्र (Domicile)</a></li>
+      <li><a href="service-income.html">आय प्रमाणपत्र (Income Certificate)</a></li>
+      <li><a href="service-pvc.html">PVC कार्ड (PVC Card)</a></li>
+    </ul>
+  </section>
+
+  <section class="accordion-services">
+    <h2>अन्य सेवाएँ</h2>
+    <div class="accordion">
+      <div class="acc-item">
+        <button class="acc-toggle" aria-expanded="false">आयुष्मान कार्ड (Ayushman Card)</button>
+        <div class="acc-panel" hidden>
+          <p><strong>Required Documents:</strong> Aadhaar, mobile number, id proof.</p>
+          <button class="apply-btn" data-service="Ayushman Card">Apply Now</button>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-toggle" aria-expanded="false">राशन कार्ड (Ration Card)</button>
+        <div class="acc-panel" hidden>
+          <p><strong>Required Documents:</strong> Aadhaar, address proof.</p>
+          <button class="apply-btn" data-service="Ration Card">Apply Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><div class="footer-col"><h3>Shoolini Digital Sewa</h3></div></div><div class="footer-bottom">© 2025 Shoolini Digital Sewa</div></footer>
+<script>document.querySelectorAll('.acc-toggle').forEach(btn=>btn.addEventListener('click', ()=>{const p=btn.nextElementSibling; p.hidden=!p.hidden; btn.setAttribute('aria-expanded', String(!p.hidden));})); document.querySelector('.footer-bottom').textContent='© '+new Date().getFullYear()+' Shoolini Digital Sewa';</script>
+</body>
+</html>

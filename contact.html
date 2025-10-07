@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="hi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact – Shoolini Digital Sewa</title><meta name="description" content="Contact Shoolini Digital Sewa – Near HDFC Bank, Rabaun, Solan. Call +91 90152 52003 or WhatsApp for CSC services."><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="images/logo-placeholder.png" alt=""><span>Shoolini Digital Sewa</span></a></div></header>
+<main class="container">
+  <h1>Contact / संपर्क</h1>
+  <section class="contact-info">
+    <p>📍 Address: Near HDFC Bank, Rabaun, District Solan, Himachal Pradesh, PIN 173211</p>
+    <p>📞 Phone: <a href="tel:+919015252003">+91 90152 52003</a></p>
+    <p>✉️ Email: <a href="mailto:csc.raboun@gmail.com">csc.raboun@gmail.com</a></p>
+    <p>🕒 Working Hours: 9:30 AM – 6:30 PM (Monday to Saturday)</p>
+  </section>
+
+  <section class="contact-form">
+    <h2>संपर्क फ़ॉर्म / Contact Form</h2>
+    <form id="contactForm" action="https://formsubmit.co/csc.raboun@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Contact form submission - Shoolini Digital Sewa">
+      <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+      <label>Service (सेवा): <input type="text" name="service" id="contactService" placeholder="Which service?" /></label>
+      <label>Full Name (पूरा नाम): <input type="text" name="name" required /></label>
+      <label>Mobile (मोबाइल): <input type="tel" name="mobile" required /></label>
+      <label>Email (ईमेल): <input type="email" name="email" /></label>
+      <label>Message (संदेश): <textarea name="message"></textarea></label>
+      <button type="submit" class="btn primary">Send / भेजें</button>
+    </form>
+    <div id="contactMsg" role="status" aria-live="polite"></div>
+  </section>
+
+  <section class="map-embed">
+    <h2>Google Map</h2>
+    <iframe src="https://www.google.com/maps?q=30.9010625,77.0915507&z=15&output=embed" style="width:100%;height:360px;border:0;" loading="lazy"></iframe>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><div class="footer-col"><h3>Shoolini Digital Sewa</h3></div></div><div class="footer-bottom">© 2025 Shoolini Digital Sewa</div></footer>
+<script>document.getElementById('contactForm').addEventListener('submit', function(e){e.preventDefault(); document.getElementById('contactMsg').textContent = 'धन्यवाद! आपकी जानकारी सफलतापूर्वक भेज दी गई है।'; this.reset();}); document.querySelector('.footer-bottom').textContent = '© ' + new Date().getFullYear() + ' Shoolini Digital Sewa';</script>
+</body>
+</html>
